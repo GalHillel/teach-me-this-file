@@ -21,6 +21,15 @@ Start with the [design decisions](DECISIONS.md) for the architecture, failure mo
 
 The repository is the review entry point; availability of the separate hosted demo may vary. Use a sample document rather than uploading private content while evaluating the app.
 
+### See the flow without an API key
+
+```bash
+npm ci
+npm run demo
+```
+
+Open the address printed by the command, select a bundled example, and try one lesson step with a citation and a stop/resume interaction. This mode uses scripted responses, so it demonstrates application behavior, not live model quality. See [How I know it works](DECISIONS.md#how-i-know-it-works) for what the tests and evaluation cover.
+
 ## Using it
 
 1. **Key.** Click the key button at the top right ("Demo key · use yours" on the live site) and paste your key. It is kept in the tab's memory only.
