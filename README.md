@@ -8,6 +8,19 @@ I built it as the home assignment for an AI Engineer role. The reasoning behind 
 - Stack: React 19, Vite, Tailwind CSS 4 and JavaScript in the browser; Node.js and Express 5 on the server; deployed on Vercel.
 - AI: bring your own key (Google AI Studio, Groq or OpenRouter). The live site also has a limited demo key on the server.
 
+## Reviewer quickstart
+
+Start with the [design decisions](DECISIONS.md) for the architecture, failure modes, and verification scope. The interesting boundary is this: **the model proposes text and assessments; the application decides whether the lesson can advance.**
+
+| Layer | Where to look |
+| --- | --- |
+| Student-facing interface | [src/components/](src/components/) |
+| Lesson state and rules | [src/lesson/](src/lesson/) and [server/lesson/](server/lesson/) |
+| Citation checking | [shared/citations.js](shared/citations.js) |
+| Repeatable checks | [tests/](tests/) and [eval/](eval/) |
+
+The repository is the review entry point; availability of the separate hosted demo may vary. Use a sample document rather than uploading private content while evaluating the app.
+
 ## Using it
 
 1. **Key.** Click the key button at the top right ("Demo key · use yours" on the live site) and paste your key. It is kept in the tab's memory only.
